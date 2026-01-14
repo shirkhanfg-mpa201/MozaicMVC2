@@ -1,0 +1,44 @@
+﻿@using MozaicMVC.ViewModels
+@model RegisterVM
+
+<div class="container">
+
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+
+    <div class="row">
+        <form method="post">
+            <div class="form-group">
+                <label asp-for="FullName">Fullname</label>
+                <input type="text" asp-for="FullName" placeholder="Enter email">
+                <span asp-validation-for="FullName"  class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="UserName">Username</label>
+                <input type="text" asp-for="UserName" placeholder="Enter email">
+                <span asp-validation-for="UserName"  class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Email">Email</label>
+                <input type="email" asp-for="Email" placeholder="Enter email">
+                <span asp-validation-for="Email"  class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Password">Password</label>
+                <input type="password" asp-for="Password" placeholder="Enter email">
+                <span asp-validation-for="Password"  class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ConfirmPassword">ConfirmPasswor</label>
+                <input type="password" asp-for="ConfirmPassword" placeholder="Enter email">
+                <span asp-validation-for="ConfirmPassword"  class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Register</button>
+        </form>
+    </div>
+</div>
+
